@@ -4,4 +4,7 @@
 ### Youtube link : 
 
 
-#### Introduction : This lab assignment deals with implementing various functions of Python programming. 
+#### Introduction : 
+This lab assignment deals with implementing various functions of Python programming. 
+
+#### Objective :  
