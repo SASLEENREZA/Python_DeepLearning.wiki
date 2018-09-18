@@ -1,1 +1,3 @@
-Welcome to the Python Lab assignment-1 wiki!
+Team ID: 15
+Name : Sasleen Reza Shaik   Class ID : 27
+Name : Sirisha Ramya   Class ID : 24
