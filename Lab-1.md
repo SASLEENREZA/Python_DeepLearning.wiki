@@ -11,4 +11,4 @@ This lab assignment deals with implementing various functions of Python programm
 
 #### Objective :  
 The principle objective of this assignment is to have a brief exposure various concepts of Python like
-* * * 
+* * * *
