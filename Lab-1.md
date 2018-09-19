@@ -13,3 +13,5 @@ The principle objective of this assignment is to have a brief exposure various c
 1. Sets, lists, tuples, dictionaries, files etc
 2. OOPS concepts
 3. Packages like Beautiful Soup
+
+#### Problem-1 :  String Search
