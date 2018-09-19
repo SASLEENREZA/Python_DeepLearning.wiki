@@ -15,11 +15,18 @@ The principle objective of this assignment is to have a brief exposure various c
 3. Packages like Beautiful Soup
 
 #### Problem-1 :  String Search
+#### Approach
 
 #### Problem-2 : File Removal
+#### Approach
 
 #### Problem-3 : Students List
+#### Approach
 
 #### Problem-4 : Hospital Management System (OOPS)
+#### Approach
 
 #### Problem-5 : Web Parsing
+#### Approach
+
+### Conclusion
