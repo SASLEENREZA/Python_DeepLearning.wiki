@@ -14,22 +14,22 @@ The principle objective of this assignment is to have a brief exposure various c
 2. OOPS concepts
 3. Packages like Beautiful Soup
 
-#### Problem-1 :  String Search
+### Problem-1 :  String Search
 #### Approach
 
-#### Problem-2 : File Removal
+### Problem-2 : File Removal
 #### Approach
 
-#### Problem-3 : Students List
+### Problem-3 : Students List
 #### Approach:
-Created a list of students of python and web-apps class. Then each of it is converted to respective set. Then set difference is applied to get the required output. 
+Created two lists of students for python and web-apps class. Then each of it is converted to respective set. Then set difference is applied to get the required output. 
 
-#### Problem-4 : Hospital Management System (OOPS)
+### Problem-4 : Hospital Management System (OOPS)
 #### Approach:
 Created classes for doctor, patient, nurse, log book, clerk, hospital and declared parameters for each of them. Implemented inheritance for doctor class. Also, implemented multiple inheritance for hospital class. Initialized each parameter of every class using constructor. Created private variable disease for patient class. Finally passed instances for hospital class to obtain the required output.
 
 
-#### Problem-5 : Web Parsing
+### Problem-5 : Web Parsing
 #### Approach
 
 ### Conclusion
