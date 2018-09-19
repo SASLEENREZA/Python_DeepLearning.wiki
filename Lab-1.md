@@ -21,7 +21,8 @@ The principle objective of this assignment is to have a brief exposure various c
 #### Approach
 
 #### Problem-3 : Students List
-#### Approach
+#### Approach:
+Created a list of students of python and web-apps class. Then each of it is converted to respective set. Then set difference is applied to get the required output. 
 
 #### Problem-4 : Hospital Management System (OOPS)
 #### Approach:
