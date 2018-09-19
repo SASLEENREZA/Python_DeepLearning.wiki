@@ -24,7 +24,9 @@ The principle objective of this assignment is to have a brief exposure various c
 #### Approach
 
 #### Problem-4 : Hospital Management System (OOPS)
-#### Approach
+#### Approach:
+Created classes for doctor, patient, nurse, log book, clerk, hospital and declared parameters for each of them. Implemented inheritance for doctor class. Also, implemented multiple inheritance for hospital class. 
+
 
 #### Problem-5 : Web Parsing
 #### Approach
