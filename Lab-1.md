@@ -18,10 +18,14 @@ The principle objective of this assignment is to have a brief exposure various c
 #### Approach:
 In this program, we took the input of user’s choice and we generated the first non-repeating character from the input as output.
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/String%20search.PNG)
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/String%20search%20output.PNG)
 
 ### Problem-2 : File Removal
 #### Approach:
 In this, we took two files as input and deleted the contents of file 2 from file 1 and saved the output in file 1. 
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/file%20difference.PNG)
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/file%20difference.PNG)
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/file%20difference%20output%202.PNG)
 
 ### Problem-3 : Students List
 #### Approach:
