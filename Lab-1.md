@@ -17,7 +17,7 @@ The principle objective of this assignment is to have a brief exposure various c
 ### Problem-1 :  String Search
 #### Approach:
 In this program, we took the input of user’s choice and we generated the first non-repeating character from the input as output.
-
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/String%20search.PNG)
 
 ### Problem-2 : File Removal
 #### Approach:
