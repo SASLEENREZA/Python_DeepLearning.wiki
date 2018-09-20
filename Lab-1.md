@@ -15,10 +15,13 @@ The principle objective of this assignment is to have a brief exposure various c
 3. Packages like Beautiful Soup
 
 ### Problem-1 :  String Search
-#### Approach
+#### Approach:
+In this program, we took the input of user’s choice and we generated the first non-repeating character from the input as output.
+
 
 ### Problem-2 : File Removal
-#### Approach
+#### Approach:
+In this, we took two files as input and deleted the contents of file 2 from file 1 and saved the output in file 1. 
 
 ### Problem-3 : Students List
 #### Approach:
@@ -30,6 +33,7 @@ Created classes for doctor, patient, nurse, log book, clerk, hospital and declar
 
 
 ### Problem-5 : Web Parsing
-#### Approach
+#### Approach:
+Used beautiful soup package to extract the table data from given URL and stored it in the form of table in excel file.
 
 ### Conclusion
