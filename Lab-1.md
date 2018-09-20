@@ -57,4 +57,5 @@ Used beautiful soup package to extract the table data from given URL and stored 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/web%20parsing%20output.jpg)
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/web%20parsing%20output%202.jpg)
 
-### Conclusion
+### Conclusion:
+ The above programs are the applications of whatever concepts we learned from beginning. This helps to think the logic and apply the features practically.
