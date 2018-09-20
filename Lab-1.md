@@ -14,7 +14,7 @@ The principle objective of this assignment is to have a brief exposure various c
 2. OOPS concepts
 3. Packages like Beautiful Soup
 
-### Problem-1 :  String Search
+### Problem-1 :  First non-repeating character search
 #### Approach:
 In this program, we took the input of user’s choice and we generated the first non-repeating character from the input as output.
 
@@ -22,7 +22,7 @@ In this program, we took the input of user’s choice and we generated the first
 #### Output:
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/String%20search%20output.PNG)
 
-### Problem-2 : File Removal
+### Problem-2 : File Content Removal
 #### Approach:
 In this, we took two files as input and deleted the contents of file 2 from file 1 and saved the output in file 1. 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-1/Documentation/file%20difference.PNG)
