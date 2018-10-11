@@ -1,7 +1,8 @@
 ### Team ID: 15
 #### Name : Sasleen Reza Shaik,   Class ID : 27
 #### Name : Navya Ramya Sirisha,   Class ID : 24
-#### Wiki link : [https://github.com/navyaramyasirisha/PYTHON2018FALL/wiki](https://github.com/navyaramyasirisha/PYTHON2018FALL/wiki)
+#### Wiki link : 
+[https://github.com/navyaramyasirisha/PYTHON2018FALL/wiki/lab2](https://github.com/navyaramyasirisha/PYTHON2018FALL/wiki/lab2)
 ### Youtube link : [Click me!](https://youtu.be/GhRJJtp9sXo)
 
 
