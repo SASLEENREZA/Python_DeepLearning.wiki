@@ -22,16 +22,16 @@ Classification and regression models, Support vector machines, Natural language 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/KNN%20output.PNG)
 
 
-### Program-2 :  Support Vector Machine
-### Approach:
+#### Program-2 :  Support Vector Machine
+#### Approach:
 
 
-### Program-3 :  Lemmatization and Bigrams
-### Approach:
+#### Program-3 :  Lemmatization and Bigrams
+#### Approach:
 
 
-### Program-4 :  Naive Bayes classification
-### Approach:
+#### Program-4 :  Naive Bayes classification
+#### Approach:
 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/Naive.PNG)
