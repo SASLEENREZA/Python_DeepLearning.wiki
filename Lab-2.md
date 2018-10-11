@@ -13,8 +13,8 @@ The principle objective of this assignment is to have a brief exposure various c
 Classification and regression models, Support vector machines, Natural language processing algorithms, K- nearest neighbours. 
 
 
-### Program-1 :  K- Nearest Neighbours
-### Approach:
+#### Program-1 :  K- Nearest Neighbours
+#### Approach:
 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/KNN.PNG)
