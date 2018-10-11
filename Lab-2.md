@@ -13,7 +13,17 @@ The principle objective of this assignment is to have a brief exposure various c
 Classification and regression models, Support vector machines, Natural language processing algorithms, K- nearest neighbours. 
 
 
-### Program-1 :  Naive Bayes classification
+### Program-2 :  Support Vector Machine
+### Approach:
+
+
+
+### Program-3 :  Lemmatization and Bigrams
+### Approach:
+
+
+
+### Program-4 :  Naive Bayes classification
 ### Approach:
 
 
