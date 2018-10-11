@@ -50,6 +50,7 @@ All the required libraries are imported and a test file is taken for NLTK analys
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK3.jpeg)
 
 #### Output:
+Summary of the NLTK analysis
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK%20output.jpeg)
 
 
