@@ -6,7 +6,7 @@
 
 
 #### Introduction : 
-This lab assignment deals with implementing various functions of Python programming. 
+This lab assignment deals with various aspects of machine learning. Libraries like Matplotlib, Numpy, Scikitlearn etc were used. 
 
 #### Objective :  
 The principle objective of this assignment is to have a brief exposure various concepts of Python like
