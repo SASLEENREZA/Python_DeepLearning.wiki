@@ -66,5 +66,7 @@ The model with K=1 proved to have the best accuracy among others.
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/KNN%20output.PNG)
 
 
+#### Conclusion:
+Some of the Applications of Python in Machine Learning & Natural Language Processing that includes its packages and modules were learnt. 
 
 
