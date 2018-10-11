@@ -41,7 +41,7 @@ Classification and regression models, Support vector machines, Natural language 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK%20output.jpeg)
 
 
-#### Program-1 : K- Nearest Neighbours
+#### Program-4 : K- Nearest Neighbours
 #### Approach: In this
 
 
