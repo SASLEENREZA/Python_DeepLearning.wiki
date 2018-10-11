@@ -31,9 +31,13 @@ The accuracy of the model is displayed.
 
 
 #### Program-2 :  Support Vector Machine
-#### Approach:
+#### Approach: Iris dataset was used in this program and all the required libraries were imported. The dataset is split into training and test data. Now SVM is applied to Poly and RBF kernels. After that, Gamma and C values are changed to find the change in accuracy. 
+
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/SVM.jpeg)
+
+#### Output:
+The accuracy of poly and RBF kernels and after changing the Gamma and C values. 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/SVM%20output.jpeg)
 
 
@@ -48,7 +52,7 @@ The accuracy of the model is displayed.
 
 #### Program-4 : K- Nearest Neighbours
 #### Approach: 
-In this all the required libraries are imported. The dataset is split into training and test data with the appropriate function. Now, the KNN function with K values 1, 50, 99 in each case is applied to check the accuracy 
+In this program, digits dataset was used and all the required libraries are imported. The dataset is split into training and test data with the appropriate function. Now, the KNN function with K values 1, 50, 99 in each case is applied to check the accuracy 
 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/KNN.PNG)
