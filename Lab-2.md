@@ -28,9 +28,17 @@ Classification and regression models, Support vector machines, Natural language 
 #### Program-2 :  Support Vector Machine
 #### Approach:
 
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/SVM.jpeg)
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/SVM%20output.jpeg)
+
 
 #### Program-3 :  Lemmatization and Bigrams
 #### Approach:
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK1.jpeg)
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK2.jpeg)
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK3.jpeg)
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK%20output.jpeg)
 
 
 #### Program-1 : K- Nearest Neighbours
