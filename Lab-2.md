@@ -6,16 +6,15 @@
 
 
 #### Introduction : 
-This lab assignment deals with various aspects of machine learning. Libraries like Matplotlib, Numpy, Scikitlearn etc were used. 
+This lab assignment deals with various aspects of machine learning. Libraries like Matplotlib, Numpy, Scikitlearn, NLTK etc were used. 
 
 #### Objective :  
 The principle objective of this assignment is to have a brief exposure various concepts of Python like
-1. Sets, lists, tuples, dictionaries, files etc
-2. OOPS concepts
-3. Packages like Beautiful Soup
+Classification and regression models, Support vector machines, Natural language processing algorithms, K- nearest neighbours. 
 
-### Problem-1 :  First non-repeating character search
-#### Approach:
+
+### Program-1 :  Naive Bayes classification
+### Approach:
 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/Naive.PNG)
@@ -23,6 +22,12 @@ The principle objective of this assignment is to have a brief exposure various c
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/Naive%20output1.PNG)
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/Naive%20output2.PNG)
+
+
+
+### Program-1 :  K- Nearest Neighbours
+### Approach:
+
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/KNN.PNG)
 
