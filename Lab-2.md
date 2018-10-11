@@ -31,7 +31,8 @@ The accuracy of the model is displayed.
 
 
 #### Program-2 :  Support Vector Machine
-#### Approach: Iris dataset was used in this program and all the required libraries were imported. The dataset is split into training and test data. Now SVM is applied to Poly and RBF kernels. After that, Gamma and C values are changed to find the change in accuracy. 
+#### Approach: 
+Iris dataset was used in this program and all the required libraries were imported. The dataset is split into training and test data. Now SVM is applied to Poly and RBF kernels. After that, Gamma and C values are changed to find the change in accuracy. 
 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/SVM.jpeg)
@@ -43,10 +44,12 @@ The accuracy of poly and RBF kernels and after changing the Gamma and C values.
 
 #### Program-3 :  Lemmatization and Bigrams
 #### Approach:
-
+All the required libraries are imported and a test file is taken for NLTK analysis. Now, all the words and sentences are tokenized. Now, lemmatization and n-gram function is applied and conclusions like bigrams with highest word frequency, top five bigrams are found out. 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK1.jpeg)
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK2.jpeg)
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK3.jpeg)
+
+#### Output:
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK%20output.jpeg)
 
 
