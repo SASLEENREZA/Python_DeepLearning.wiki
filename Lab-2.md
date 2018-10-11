@@ -15,13 +15,17 @@ Classification and regression models, Support vector machines, Natural language 
 
 
 #### Program-1 :  Naive Bayes classification
-#### Approach:
-
+#### Approach: For this program, Iris dataset was used. All the required libraries were imported. The dataset was split up into training and test data and Gaussian Naive Bayes function is applied. 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/Naive.PNG)
 
+#### Output:
+The pairwise scatterplot of the species
+
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/Naive%20output1.PNG)
 
+
+The accuracy of the model is displayed. 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/Naive%20output2.PNG)
 
 
