@@ -47,10 +47,14 @@ The accuracy of the model is displayed.
 
 
 #### Program-4 : K- Nearest Neighbours
-#### Approach: In this
+#### Approach: 
+In this all the required libraries are imported. The dataset is split into training and test data with the appropriate function. Now, the KNN function with K values 1, 50, 99 in each case is applied to check the accuracy 
 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/KNN.PNG)
+
+#### Output:
+The model with K=1 proved to have the best accuracy among others.
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/KNN%20output.PNG)
 
