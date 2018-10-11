@@ -15,8 +15,8 @@ Classification and regression models, Support vector machines, Natural language 
 
 
 #### Program-1 :  Naive Bayes classification
-#### 
-Approach: For this program, Iris dataset was used. All the required libraries were imported. The dataset was split up into training and test data and Gaussian Naive Bayes function is applied. 
+#### Approach: 
+For this program, Iris dataset was used. All the required libraries were imported. The dataset was split up into training and test data and Gaussian Naive Bayes function is applied. 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/Naive.PNG)
 
@@ -31,16 +31,14 @@ The accuracy of the model is displayed.
 
 
 #### Program-2 :  Support Vector Machine
-#### 
-Approach:
+#### Approach:
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/SVM.jpeg)
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/SVM%20output.jpeg)
 
 
 #### Program-3 :  Lemmatization and Bigrams
-#### 
-Approach:
+#### Approach:
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK1.jpeg)
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/NLTK2.jpeg)
@@ -49,8 +47,7 @@ Approach:
 
 
 #### Program-4 : K- Nearest Neighbours
-#### 
-Approach: In this
+#### Approach: In this
 
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-2/Documentation/KNN.PNG)
