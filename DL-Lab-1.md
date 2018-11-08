@@ -43,3 +43,4 @@ We got the results as Accuracy = 95% loss= 22%
 
 
 #### Conclusion:
+Thus the linear regression and logistic regression have been worked out by varying the hyperparameter values and the accuracy and losses are calculated.
