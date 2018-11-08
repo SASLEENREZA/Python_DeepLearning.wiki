@@ -19,7 +19,9 @@ The assignment is divided into two tasks which focuses to make one familiar with
 The main objective is to analyse the Linear Regression Model on a dataset. A graph is plotted in the Tensor Board and also losses are calculated. The variation in results can be viewed by changing learning rate, batch size, optimizer, activation function in each case. To implement the Linear Regression model, we have used mnist dataset. The model is trained by varying epochs, batch size and optimizer. We have used the Deep Learning libraries and concepts like Keras,Tensorboard, optimizer and Activation functions to evaluate the model. 
 
 Case 1: batch_size = 128, nb_classes = 20, nb_epoch = 200, optimizer=adam learning rate=0.002, activation function=sigmoid, Results: Loss- 17%
-
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/2018-11-07%20(3).png)
+Case 2: batch_size = 140, nb_classes = 10, nb_epoch = 50, optimizer=RMSprop, learning rate=0.001, activation function=tanh,sigmoid ,Results: Loss- 12%
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/2018-11-07%20(4).png)
 #### Output 
 
 #### Program-2 : Logistic Regression
