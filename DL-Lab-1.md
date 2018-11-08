@@ -25,6 +25,7 @@ Case 2: batch_size = 140, nb_classes = 10, nb_epoch = 50, optimizer=RMSprop, lea
 
 #### Program-2 : Logistic Regression 
 To implement logistic regression, we took MNIST dataset of handwritten digits. We built a Sequential model and tuned the model by changing the hyperparameters and calculated which suited the best while calculating the loss and accuracy and also plotting these values in tensorboard.
+
 Case 1: Batch size: 150, classes= 30, epoch = 400 optimizer=adam
 We got the results as Accuracy = 92% loss= 27%
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/2018-11-07.png)
