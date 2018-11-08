@@ -30,12 +30,15 @@ To implement logistic regression, we took MNIST dataset of handwritten digits. W
 
 Case 1: Batch size: 150, classes= 30, epoch = 400 optimizer=adam
 We got the results as Accuracy = 92% loss= 27%
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/deep6.PNG)
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/2018-11-07.png)
 Case 2: Batch size: 130, classes= 20, epoch = 200 optimizer=relu
 We got the results as Accuracy = 92% loss= 27%
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/deep6.PNG)
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/2018-11-07%20(1).png)
 Case 3: Batch size: 180, classes= 10, epoch = 200 optimizer=adam
 We got the results as Accuracy = 95% loss= 22%
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/deep6.PNG)
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-3/Documentation/2018-11-07%20(2).png)
 
 
