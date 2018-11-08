@@ -3,7 +3,8 @@
 #### Name : Navya Ramya Sirisha, Class ID : 24
 ### Youtube link : [Click me!](https://www.youtube.com/watch?v=Q7W1OaonHxo&feature=youtu.be)
 
-#### Introduction : The main aim of the lab assignment is to create an exposure to Deep Learning Concepts like:
+#### Introduction : 
+The main aim of the lab assignment is to create an exposure to Deep Learning Concepts like:
 * Linear Regression
 * Logistic Regression
 
