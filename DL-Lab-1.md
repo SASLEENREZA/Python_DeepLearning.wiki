@@ -16,3 +16,11 @@ The assignment is divided into two tasks which focuses to make one familiar with
 
 
 #### Program-1 :  Linear Regression
+
+#### Output
+
+#### Program-2 : Logistic Regression
+
+#### Output
+
+#### Conclusion:
