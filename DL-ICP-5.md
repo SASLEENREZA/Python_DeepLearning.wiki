@@ -17,4 +17,7 @@ We have added more convolutional layers to increase the accuracy of model. We ha
 
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/DLICP-5/Documentation/Screenshot%20(21).png)
 
+The accuracy of the model is 54.91% with the loss 1.23
+
+#### Tensorboard graph
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/DLICP-5/Documentation/icp5.jpeg)
