@@ -4,7 +4,7 @@
 ### Youtube link : 
 
 #### Introduction: 
-In this ICP, we have worked on CIFAR-10 dataset (as in sourcecode) to achieve image classification and evaluated the model for accuracy.
+In this ICP, we have worked on MNIST dataset to achieve image classification and evaluated the model for accuracy.
 
 #### Objective:
 Increasing the performance of model by adding more convolutional layers. Following the instructions (all at once) as per the task and reporting the accuracy.
