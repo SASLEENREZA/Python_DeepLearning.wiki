@@ -2,7 +2,7 @@
 #### Name: Navya Ramya Sirisha, ID:24
 
 ### Youtube link : 
-### Source code link:
+### Source code link : 
 
 #### Introduction: 
 In this ICP, we have worked on MNIST dataset to achieve image classification and evaluated the model for accuracy.
