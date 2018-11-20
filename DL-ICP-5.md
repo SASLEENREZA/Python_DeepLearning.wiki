@@ -11,3 +11,8 @@ Increasing the performance of model by adding more convolutional layers. Followi
 
 #### Approach:
 We have added more convolutional layers to increase the accuracy of model. We have also added dropout layers and max pooling to increase model's accuracy.
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/DLICP-5/Documentation/Screenshot%20(23).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/DLICP-5/Documentation/Screenshot%20(22).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/DLICP-5/Documentation/Screenshot%20(21).png)
