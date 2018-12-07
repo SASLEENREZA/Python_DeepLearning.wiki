@@ -2,7 +2,7 @@
 #### Name : Sasleen Reza Shaik, Class ID : 27
 #### Name : Navya Ramya Sirisha, Class ID : 24
 #### GitHub link :
-### Video link :
+### Video link : https://drive.google.com/file/d/1POcel8e8Yu92c1tZn4Emm5MPmet4DgKq/view?usp=sharing
 
 #### Introduction : 
 The main aim of the lab assignment is to create an exposure to Deep Learning Concepts and apply CNN, LSTM and RNN models for Text and Image Classification.
@@ -56,3 +56,5 @@ For this model we took CIFAR10 dataset and then we divided the data into trainin
 ![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(26).png)
 
 #### Conclusion:
+From our observation we figured out that LSTM model works best for text analysis than any other models.
+
