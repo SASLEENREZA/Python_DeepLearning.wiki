@@ -22,8 +22,11 @@ For this task we took Aviation Dataset from Kaggle and then we loaded the data i
 For this task we took Aviation Dataset from Kaggle and then we loaded the data into the model. After loading the data we divided the data into training and testing data and then we evaluated the data using RNN/LSTM model by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
 
 #### Program-3 :  Comparison
+
 Model Name	CNN	RNN	LSTM
+
 Accuracy	89.65%	84.35%	93.27%
+
 Loss	        6.69%	37.25% 	18.08%
 
 
