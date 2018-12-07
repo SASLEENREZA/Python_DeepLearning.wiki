@@ -18,6 +18,12 @@ The assignment is divided into four tasks which focuses to make one familiar wit
 #### Program-1 :  Text classification with CNN
 For this task we took Aviation Dataset from Kaggle and then we loaded the data into the model. After loading the data we divided the data into training and testing data and then we evaluated the data using CNN model by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
 
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(3).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(2).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(6).png)
+
 #### Program-2 :  Text classification with RNN/LSTM
 For this task we took Aviation Dataset from Kaggle and then we loaded the data into the model. After loading the data we divided the data into training and testing data and then we evaluated the data using RNN/LSTM model by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
 
