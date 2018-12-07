@@ -43,6 +43,8 @@ Accuracy	89.65%	84.35%	93.27%
 
 Loss	        6.69%	37.25% 	18.08%
 
+ ### LSTM>CNN>RNN
+
 
 #### Program-4 :  Image classification with CNN
 For this model we took CIFAR10 dataset and then we divided the data into training and testing data and then we evaluated the data by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
