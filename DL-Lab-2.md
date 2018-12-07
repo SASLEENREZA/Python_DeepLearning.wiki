@@ -37,13 +37,13 @@ For this task we took Aviation Dataset from Kaggle and then we loaded the data i
 
 #### Program-3 :  Comparison
 
-Model Name	CNN	RNN	LSTM
+**Model Name**	_CNN	RNN	LSTM_
 
-Accuracy	89.65%	84.35%	93.27%
+**Accuracy**	89.65%	84.35%	93.27%
 
-Loss	        6.69%	37.25% 	18.08%
+**Loss	**        6.69%	37.25% 	18.08%
 
- ### LSTM>CNN>RNN
+ ####**** LSTM>CNN>RNN
 
 
 #### Program-4 :  Image classification with CNN
