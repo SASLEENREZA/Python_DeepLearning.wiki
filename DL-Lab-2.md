@@ -27,6 +27,14 @@ For this task we took Aviation Dataset from Kaggle and then we loaded the data i
 #### Program-2 :  Text classification with RNN/LSTM
 For this task we took Aviation Dataset from Kaggle and then we loaded the data into the model. After loading the data we divided the data into training and testing data and then we evaluated the data using RNN/LSTM model by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
 
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(19).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(12).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(16).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(15).png)
+
 #### Program-3 :  Comparison
 
 Model Name	CNN	RNN	LSTM
@@ -38,5 +46,11 @@ Loss	        6.69%	37.25% 	18.08%
 
 #### Program-4 :  Image classification with CNN
 For this model we took CIFAR10 dataset and then we divided the data into training and testing data and then we evaluated the data by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(24).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(25).png)
+
+![](https://github.com/SASLEENREZA/Python_DeepLearning/blob/master/Lab-4/Documentation/2018-12-05%20(26).png)
 
 #### Conclusion:
