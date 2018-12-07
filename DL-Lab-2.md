@@ -14,3 +14,20 @@ The assignment is divided into four tasks which focuses to make one familiar wit
 * Implement the text classification with RNN/LSTM model.
 * Comparing the results of CNN and RNN/LSTM models, for the text classification for same dataset and to describe which model is best for the text classification.
 * Implement the image classification with CNN model.
+
+#### Program-1 :  Text classification with CNN
+For this task we took Aviation Dataset from Kaggle and then we loaded the data into the model. After loading the data we divided the data into training and testing data and then we evaluated the data using CNN model by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
+
+#### Program-2 :  Text classification with RNN/LSTM
+For this task we took Aviation Dataset from Kaggle and then we loaded the data into the model. After loading the data we divided the data into training and testing data and then we evaluated the data using RNN/LSTM model by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
+
+#### Program-3 :  Comparison
+Model Name	CNN	RNN	LSTM
+Accuracy	89.65%	84.35%	93.27%
+Loss	        6.69%	37.25% 	18.08%
+
+
+#### Program-4 :  Image classification with CNN
+For this model we took CIFAR10 dataset and then we divided the data into training and testing data and then we evaluated the data by applying maxpooling, dense and convolutional layers. And then we fitted the data into the model and plotted the graphs for loss and accuracy obtained.
+
+#### Conclusion:
